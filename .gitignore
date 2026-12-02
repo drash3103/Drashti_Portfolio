@@ -1,0 +1,18 @@
+# dependencies & build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# env / OS
+.env*
+.DS_Store
+
+# private working files (not part of the site)
+source/
+portfolio-prompt.md
+portfolio-ui-design-prompt.md
+Drashti_Joshi_Projects_and_Achievements.md
+Drashti_Joshi_CV_website.pdf
+public/cv.pdf

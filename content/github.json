@@ -1,0 +1,537 @@
+{
+  "username": "drash3103",
+  "fetchedAt": "2026-11-25T19:07:46Z",
+  "repos": [
+    {
+      "name": "IELTS_prediction (CtrlAltBuild Freelance)",
+      "url": "https://github.com/taneeshk12/IELTS_prediction",
+      "description": "IELTS score prediction project built during freelance work with CtrlAltBuild Technologies.",
+      "theme": "CtrlAltBuild Freelance",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 10000
+      },
+      "topics": [
+        "ml",
+        "freelance"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-01-15T00:00:00Z",
+      "updatedAt": "2026-02-20T00:00:00Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 100
+    },
+    {
+      "name": "GermanVocab (CtrlAltBuild Freelance)",
+      "url": "https://github.com/taneeshk12/GermanVocab",
+      "description": "Interactive German A1 vocabulary learning web app with 965+ words, flashcards, translation, and sentence practice.",
+      "theme": "CtrlAltBuild Freelance",
+      "visibility": "show",
+      "primaryLanguage": "TypeScript",
+      "languages": {
+        "TypeScript": 569060,
+        "CSS": 4836,
+        "Python": 1303,
+        "JavaScript": 639
+      },
+      "topics": [
+        "nextjs",
+        "typescript",
+        "german",
+        "freelance"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-01-05T07:58:14Z",
+      "updatedAt": "2026-02-27T15:00:41Z",
+      "year": 2026,
+      "homepage": "https://german-vocab-liart.vercel.app",
+      "isFork": false,
+      "sizeKb": 3579
+    },
+    {
+      "name": "solidworks (CtrlAltBuild Freelance)",
+      "url": "https://github.com/CtrlAltBuild/solidworks",
+      "description": "SEO-optimized Next.js 15 website for CAB Authorized (SolidWorks training, placement, and design services).",
+      "theme": "CtrlAltBuild Freelance",
+      "visibility": "show",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 103179,
+        "CSS": 84771
+      },
+      "topics": [
+        "nextjs",
+        "seo",
+        "freelance"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-01-09T14:22:43Z",
+      "updatedAt": "2026-02-18T07:06:16Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 53657
+    },
+    {
+      "name": "Didpl (CtrlAltBuild Freelance)",
+      "url": "https://github.com/CtrlAltBuild-Technologies/Didpl",
+      "description": "Real-estate CRM web application built for CtrlAltBuild Technologies using Next.js, TypeScript, and Python.",
+      "theme": "CtrlAltBuild Freelance",
+      "visibility": "show",
+      "primaryLanguage": "TypeScript",
+      "languages": {
+        "TypeScript": 326265,
+        "Python": 2584,
+        "CSS": 1278,
+        "Shell": 934,
+        "JavaScript": 589
+      },
+      "topics": [
+        "crm",
+        "nextjs",
+        "typescript",
+        "freelance"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-02-09T10:27:57Z",
+      "updatedAt": "2026-09-18T11:27:56Z",
+      "year": 2026,
+      "homepage": "https://didpl.vercel.app",
+      "isFork": false,
+      "sizeKb": 40985
+    },
+    {
+      "name": "AI_based_Hospital_Triage_System_Group-25",
+      "url": "https://github.com/taneeshk12/AI_based_Hospital_Triage_System_Group-25",
+      "description": "OmniHealth Diagnostics: Multi-agent clinical triage dashboard with 4 ML sub-agents (Cardiac, Sepsis, Respiratory, General), rule-based safety layer, SHAP + ESI fusion, and FAISS + LLaMA 3.3 chatbot.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "featured",
+      "caseStudySlug": "hospital-triage-system",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 79343844,
+        "C++": 5294525,
+        "Jupyter Notebook": 3724591,
+        "JavaScript": 192452,
+        "CSS": 105053
+      },
+      "topics": [
+        "clinical-ai",
+        "multi-agent",
+        "xgboost",
+        "shap",
+        "rag"
+      ],
+      "stars": 0,
+      "forks": 2,
+      "createdAt": "2026-06-07T11:21:53Z",
+      "updatedAt": "2026-07-10T20:27:10Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 205348
+    },
+    {
+      "name": "CARLA_Safety_Case",
+      "url": "https://github.com/drash3103/CARLA_Safety_Case",
+      "description": "Three binary classifiers (pedestrian, vehicle, traffic light) on CARLA data with FGSM robustness, calibration, OOD detection, and Grad-CAM.",
+      "theme": "ML Safety & Computer Vision",
+      "visibility": "featured",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 16974772
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-05-27T16:47:45Z",
+      "updatedAt": "2026-08-22T22:03:04Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 212069,
+      "caseStudySlug": "carla-safety-case"
+    },
+    {
+      "name": "MCP_DataPilotAI",
+      "url": "https://github.com/drash3103/MCP_DataPilotAI",
+      "description": "AI database assistant converting CSVs into isolated SQLite DBs for natural-language analysis via an Ollama agent (qwen3:8b) and MCP tools.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "featured",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 48547
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-07-31T17:16:41Z",
+      "updatedAt": "2026-07-31T17:19:07Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 2151,
+      "caseStudySlug": "datapilot-ai-mcp"
+    },
+    {
+      "name": "RAG_Codebase_Explainer",
+      "url": "https://github.com/drash3103/RAG_Codebase_Explainer",
+      "description": "End-to-end RAG system indexing GitHub repositories into ChromaDB with local Ollama inference and a Streamlit UI.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 12056
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-06-22T11:06:33Z",
+      "updatedAt": "2026-06-22T11:09:17Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 4
+    },
+    {
+      "name": "drash3103",
+      "url": "https://github.com/drash3103/drash3103",
+      "description": "GitHub profile README repository.",
+      "theme": "Other",
+      "visibility": "hide",
+      "primaryLanguage": null,
+      "languages": {},
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-06-22T10:54:01Z",
+      "updatedAt": "2026-06-22T11:01:54Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 9
+    },
+    {
+      "name": "CV_Practicals",
+      "url": "https://github.com/drash3103/CV_Practicals",
+      "description": "Jupyter notebooks covering computer vision practicals and MediaPipe implementations.",
+      "theme": "ML Safety & Computer Vision",
+      "visibility": "show",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 15060791
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-06-22T10:30:53Z",
+      "updatedAt": "2026-06-22T10:33:11Z",
+      "year": 2026,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 11293
+    },
+    {
+      "name": "ChessieBot",
+      "url": "https://github.com/drash3103/ChessieBot",
+      "description": "FastAPI + RAG chess assistant with strict context-only responses, voice input guides, and Docker/Railway deployment.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 166713,
+        "Shell": 1182,
+        "Dockerfile": 1153,
+        "Procfile": 51
+      },
+      "topics": [],
+      "stars": 1,
+      "forks": 1,
+      "createdAt": "2025-12-03T17:07:56Z",
+      "updatedAt": "2026-03-13T09:22:18Z",
+      "year": 2025,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 221
+    },
+    {
+      "name": "AakashMarketing",
+      "url": "https://github.com/drash3103/AakashMarketing",
+      "description": "Next.js web application deployed on Vercel.",
+      "theme": "Web & Full-Stack",
+      "visibility": "show",
+      "primaryLanguage": "HTML",
+      "languages": {
+        "HTML": 2012580,
+        "JavaScript": 92024,
+        "CSS": 1311
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-11-15T11:38:23Z",
+      "updatedAt": "2025-11-15T11:50:36Z",
+      "year": 2025,
+      "homepage": "https://aakash-marketing.vercel.app",
+      "isFork": false,
+      "sizeKb": 11181
+    },
+    {
+      "name": "AI-Voice-Assistant",
+      "url": "https://github.com/drash3103/AI-Voice-Assistant",
+      "description": "Web demo integrating ElevenLabs Text-to-Speech with a simulated SIP telephony call flow.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "show",
+      "primaryLanguage": "HTML",
+      "languages": {
+        "HTML": 10185,
+        "Python": 6307
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-09-16T14:30:12Z",
+      "updatedAt": "2025-09-16T14:39:30Z",
+      "year": 2025,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 389
+    },
+    {
+      "name": "InternshipAssignment",
+      "url": "https://github.com/drash3103/InternshipAssignment",
+      "description": "Reddit user persona generator using PRAW, spaCy NER, and t5-small summarization with HTML/WebP outputs.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 22366,
+        "HTML": 11271
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-07-16T11:44:23Z",
+      "updatedAt": "2025-07-16T11:45:58Z",
+      "year": 2025,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 803
+    },
+    {
+      "name": "Facial-Emotion-Detector",
+      "url": "https://github.com/drash3103/Facial-Emotion-Detector",
+      "description": "CNN-based facial emotion recognition model trained with TensorFlow/Keras and OpenCV.",
+      "theme": "ML Safety & Computer Vision",
+      "visibility": "show",
+      "primaryLanguage": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 247909,
+        "HTML": 158250
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-05-23T11:22:30Z",
+      "updatedAt": "2025-05-23T11:24:55Z",
+      "year": 2025,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 15575
+    },
+    {
+      "name": "Image-Processing-Toolkit",
+      "url": "https://github.com/drash3103/Image-Processing-Toolkit",
+      "description": "Interactive Streamlit and OpenCV toolkit with a built-in handbook for image enhancement and filtering.",
+      "theme": "ML Safety & Computer Vision",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 16295
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-05-23T11:00:47Z",
+      "updatedAt": "2025-05-23T11:15:01Z",
+      "year": 2025,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 4
+    },
+    {
+      "name": "community-app",
+      "url": "https://github.com/drash3103/community-app",
+      "description": "Next.js community web application.",
+      "theme": "Web & Full-Stack",
+      "visibility": "show",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 1237,
+        "CSS": 36
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-06-22T13:52:25Z",
+      "updatedAt": "2024-06-22T13:59:40Z",
+      "year": 2024,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 28
+    },
+    {
+      "name": "Summarizer-App",
+      "url": "https://github.com/drash3103/Summarizer-App",
+      "description": "Streamlit PDF and text summarization app built with txtai and PyPDF2.",
+      "theme": "AI Agents, LLMs & RAG",
+      "visibility": "show",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 4325
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-04-05T17:06:22Z",
+      "updatedAt": "2024-04-05T17:14:30Z",
+      "year": 2024,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 1
+    },
+    {
+      "name": "FMCG-website",
+      "url": "https://github.com/drash3103/FMCG-website",
+      "description": "React web application for an FMCG storefront.",
+      "theme": "Web & Full-Stack",
+      "visibility": "show",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 30971,
+        "CSS": 13737,
+        "HTML": 2147
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2023-10-30T07:17:20Z",
+      "updatedAt": "2023-10-30T07:20:26Z",
+      "year": 2023,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 6887
+    },
+    {
+      "name": "weddin-planners-website",
+      "url": "https://github.com/drash3103/weddin-planners-website",
+      "description": "Responsive multi-page HTML/CSS website built during a 2nd-semester web development internship.",
+      "theme": "Web & Full-Stack",
+      "visibility": "show",
+      "primaryLanguage": "HTML",
+      "languages": {
+        "HTML": 81395,
+        "CSS": 44972
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2023-07-05T09:40:33Z",
+      "updatedAt": "2023-07-05T09:49:17Z",
+      "year": 2023,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 33
+    },
+    {
+      "name": "firebase-blog-dbms",
+      "url": "https://github.com/drash3103/firebase-blog-dbms",
+      "description": "React and Firebase blog application built for a DBMS project.",
+      "theme": "Web & Full-Stack",
+      "visibility": "show",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 19449,
+        "CSS": 2262,
+        "HTML": 2219
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2023-05-15T09:00:33Z",
+      "updatedAt": "2023-06-06T18:13:46Z",
+      "year": 2023,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 661
+    },
+    {
+      "name": "blog-app-using-react-and-firebase",
+      "url": "https://github.com/drash3103/blog-app-using-react-and-firebase",
+      "description": "Empty placeholder repository.",
+      "theme": "Other",
+      "visibility": "hide",
+      "primaryLanguage": null,
+      "languages": {},
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2023-05-14T09:39:07Z",
+      "updatedAt": "2023-05-14T09:39:08Z",
+      "year": 2023,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 0
+    },
+    {
+      "name": "simple-beginners-website-",
+      "url": "https://github.com/drash3103/simple-beginners-website-",
+      "description": "Early static HTML/CSS learning exercise.",
+      "theme": "Other",
+      "visibility": "hide",
+      "primaryLanguage": "HTML",
+      "languages": {
+        "HTML": 8798,
+        "CSS": 4225
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2023-01-20T13:21:35Z",
+      "updatedAt": "2023-01-20T13:23:41Z",
+      "year": 2023,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 5
+    },
+    {
+      "name": "rock-paper-scissors",
+      "url": "https://github.com/drash3103/rock-paper-scissors",
+      "description": "Early browser Rock-Paper-Scissors game in vanilla JS.",
+      "theme": "Other",
+      "visibility": "hide",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 3044,
+        "CSS": 2629,
+        "HTML": 1463
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2022-11-16T17:22:56Z",
+      "updatedAt": "2022-11-16T17:26:52Z",
+      "year": 2022,
+      "homepage": null,
+      "isFork": false,
+      "sizeKb": 3
+    }
+  ]
+}

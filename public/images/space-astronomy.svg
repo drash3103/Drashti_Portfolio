@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#181B24" />
+  <!-- Subtle stars -->
+  <circle cx="68" cy="74" r="1.6" fill="#FAF7F2" opacity="0.85" />
+  <circle cx="122" cy="52" r="1.2" fill="#FAF7F2" opacity="0.6" />
+  <circle cx="195" cy="90" r="1.8" fill="#F0A93B" opacity="0.9" />
+  <circle cx="248" cy="64" r="1.4" fill="#FAF7F2" opacity="0.75" />
+  <circle cx="315" cy="112" r="2" fill="#FAF7F2" opacity="0.9" />
+  <circle cx="88" cy="146" r="1.3" fill="#FAF7F2" opacity="0.65" />
+  <circle cx="152" cy="168" r="1.5" fill="#F0A93B" opacity="0.8" />
+  <circle cx="268" cy="158" r="1.2" fill="#FAF7F2" opacity="0.6" />
+  <circle cx="342" cy="190" r="1.5" fill="#FAF7F2" opacity="0.7" />
+  <circle cx="52" cy="212" r="1.2" fill="#FAF7F2" opacity="0.5" />
+  <!-- Faint constellation lines -->
+  <path d="M 68 74 L 122 52 L 195 90 L 248 64 L 315 112" stroke="#F0A93B" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.5" />
+  <path d="M 88 146 L 152 168 L 268 158" stroke="#5CC8BB" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.45" />
+  <!-- Crescent moon -->
+  <path d="M 290 220 A 38 38 0 1 1 255 170 A 29 29 0 1 0 290 220 Z" fill="#F0A93B" opacity="0.9" />
+  <!-- Quiet horizon & hills -->
+  <path d="M 0 330 Q 95 288, 195 316 T 400 302 L 400 400 L 0 400 Z" fill="#12141B" />
+  <path d="M 0 356 Q 130 330, 250 352 T 400 344 L 400 400 L 0 400 Z" fill="#0D0F14" />
+  <!-- Small telescope silhouette -->
+  <line x1="312" y1="318" x2="296" y2="365" stroke="#ECE7DE" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  <line x1="312" y1="318" x2="328" y2="365" stroke="#ECE7DE" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  <line x1="292" y1="304" x2="334" y2="322" stroke="#F0A93B" stroke-width="4" stroke-linecap="round" opacity="0.9" />
+</svg>

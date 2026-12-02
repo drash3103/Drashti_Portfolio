@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FAF7F2" />
+  <!-- Ruled notebook lines -->
+  <g stroke="#E7E1D7" stroke-width="1">
+    <line x1="0" y1="64" x2="400" y2="64" />
+    <line x1="0" y1="104" x2="400" y2="104" />
+    <line x1="0" y1="144" x2="400" y2="144" />
+    <line x1="0" y1="184" x2="400" y2="184" />
+    <line x1="0" y1="224" x2="400" y2="224" />
+    <line x1="0" y1="264" x2="400" y2="264" />
+    <line x1="0" y1="304" x2="400" y2="304" />
+    <line x1="0" y1="344" x2="400" y2="344" />
+  </g>
+  <!-- Margin line -->
+  <line x1="56" y1="0" x2="56" y2="400" stroke="#C77A12" stroke-width="1.2" opacity="0.45" />
+  <!-- Notebook vocabulary notes -->
+  <text x="74" y="94" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#C77A12">Hallo!</text>
+  <text x="74" y="135" font-family="monospace" font-size="16" fill="#1D1D1F">der Tisch   — table</text>
+  <text x="74" y="175" font-family="monospace" font-size="16" fill="#1D1D1F">die Lampe   — lamp</text>
+  <text x="74" y="215" font-family="monospace" font-size="16" fill="#1D1D1F">das Buch    — book</text>
+  <text x="74" y="255" font-family="monospace" font-size="16" fill="#2F7D73">lernen      — to learn</text>
+  <!-- A2 progress note -->
+  <rect x="74" y="290" width="220" height="36" rx="18" fill="#FFFFFF" stroke="#E7E1D7" stroke-width="1.5" />
+  <text x="96" y="313" font-family="monospace" font-size="14" fill="#6B665E">Deutsch A2 · Magdeburg</text>
+</svg>
