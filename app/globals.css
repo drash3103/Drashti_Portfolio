@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --line: #E7E1D7;
+  --ink: #1D1D1F;
+  --muted: #6B665E;
+  --marigold: #C77A12;
+  --teal: #2F7D73;
+  --brick: #B5442F;
+  --shadow-warm: 0 1px 2px rgba(60, 40, 10, 0.06), 0 8px 24px rgba(60, 40, 10, 0.06);
+  --shadow-warm-lg: 0 4px 12px rgba(60, 40, 10, 0.08), 0 16px 36px rgba(60, 40, 10, 0.08);
+  /* Legacy aliases */
+  --text: var(--ink);
+  --accent: var(--marigold);
+  --accent-2: var(--teal);
+}
+
+html.dark {
+  --bg: #121316;
+  --surface: #1A1C20;
+  --line: #2A2D33;
+  --ink: #ECE7DE;
+  --muted: #9C978F;
+  --marigold: #F0A93B;
+  --teal: #5CC8BB;
+  --brick: #E5715B;
+  --shadow-warm: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-warm-lg: 0 4px 12px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-variation-settings: "opsz" 72;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--marigold) 22%, transparent);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--marigold);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+.prose-width {
+  max-width: 68ch;
+}
+
+.paper-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-warm);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.paper-card:hover {
+  border-color: color-mix(in srgb, var(--marigold) 40%, var(--line));
+}
+
+/* Marigold growing underline for inline body links */
+.ink-link {
+  position: relative;
+  color: var(--ink);
+  text-decoration: none;
+  background-image: linear-gradient(var(--marigold), var(--marigold));
+  background-size: 0% 1.5px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ink-link:hover {
+  color: var(--marigold);
+  background-size: 100% 1.5px;
+}
+
+/* Faint 24px notebook graph-paper grid with radial fade */
+.notebook-grid {
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--line) 42%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 42%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 80% 75% at 50% 45%, black 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 75% at 50% 45%, black 35%, transparent 100%);
+}
+
+/* Ruled notebook lines */
+.notebook-ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    color-mix(in srgb, var(--line) 65%, transparent) 31px,
+    color-mix(in srgb, var(--line) 65%, transparent) 32px
+  );
+}
+
+/* Bandhani dot texture */
+.bandhani-dots {
+  background-image:
+    radial-gradient(circle, var(--marigold) 1.25px, transparent 1.25px),
+    radial-gradient(circle, var(--marigold) 0.9px, transparent 0.9px);
+  background-size: 36px 36px, 24px 24px;
+  background-position: 0 0, 12px 18px;
+  opacity: 0.055;
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 40%, black 30%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 40%, black 30%, transparent 100%);
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .paper-card,
+  .ink-link,
+  body {
+    transition: none;
+  }
+}
+
+/* The Elbe — seamless flowing river under the Dom */
+@keyframes elbe-flow {
+  from { transform: translateX(0); }
+  to { transform: translateX(-40px); }
+}
+.elbe-flow {
+  animation: elbe-flow 4s linear infinite;
+}
+.elbe-flow-slow {
+  animation-duration: 7s;
+  animation-direction: reverse;
+}
+
+/* Line-drawing sketch-in */
+.sketch .sk-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.sketch .sk-fade {
+  opacity: 0;
+}
+.sketch.is-visible .sk-draw {
+  animation: sk-draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.sketch.is-visible .sk-fade {
+  animation: sk-fade 0.6s ease-out forwards;
+}
+@keyframes sk-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes sk-fade {
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elbe-flow {
+    animation: none;
+  }
+  .sketch .sk-draw,
+  .sketch.is-visible .sk-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .sketch .sk-fade,
+  .sketch.is-visible .sk-fade {
+    animation: none;
+    opacity: 1;
+  }
+}
