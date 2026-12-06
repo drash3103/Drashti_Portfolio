@@ -29,12 +29,12 @@ export const featuredProjects: FeaturedProject[] = [
   {
     slug: "cohortlens-medtech-hackathon",
     title: "CohortLens: Clinical Data Retrieval Across RIS & PACS",
-    subtitle: "Privacy-preserving AI research assistant · MedTech & More Hackathon Winner",
-    period: "Dec 2026 · Hackathon Winner",
+    subtitle: "Privacy-preserving AI research assistant · MedTech & More 2nd Place",
+    period: "Dec 2026 · 2nd Place",
     summary:
-      "Built with Team FlowState for Challenge #10 at MedTech & More Hackathon Magdeburg 2026 (Research Campus STIMULATE). Turns plain-language clinical research questions into traceable datasets from RIS and PACS using local MedGemma screening, HMAC-SHA256 pseudonymisation, DICOM viewing, and a what-if patient funnel.",
+      "Built in 26 hours with Team FlowState (team of 5) for Challenge #10 at MedTech & More Hackathon Magdeburg 2026. Turns plain-language clinical research questions into traceable datasets from RIS and PACS using local MedGemma screening, HMAC-SHA256 pseudonymisation, DICOM viewing, and a what-if patient funnel.",
     metrics: [
-      { label: "Event", value: "MedTech & More 2026 (Winner)" },
+      { label: "Event", value: "MedTech & More 2026 (2nd Place)" },
       { label: "Local Screening", value: "MedGemma (Ollama)" },
       { label: "Privacy", value: "HMAC-SHA256 + scrubbing" },
       { label: "Systems", value: "RIS + PACS / DICOM" },
@@ -42,7 +42,7 @@ export const featuredProjects: FeaturedProject[] = [
     readouts: [
       {
         label: "Hackathon Result",
-        valueDisplay: "Challenge #10 Winner",
+        valueDisplay: "2nd Place (26h build)",
         fillPct: 100,
         status: "pass",
       },

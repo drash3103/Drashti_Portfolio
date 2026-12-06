@@ -60,15 +60,15 @@ export const technicalReports: TechnicalReport[] = [
 
 export const ongoingResearch: OngoingResearch[] = [
   {
-    title: "Vision-Language Models for Anomaly Detection in Driving Scenes",
-    institution: "Otto von Guericke University Magdeburg",
+    title: "Vision-Language Models for Driving-Scene Memory",
+    institution: "Otto von Guericke University Magdeburg · Oct 2026 – Present",
     status: "In Progress",
     summary:
-      "Student research project investigating how vision-language models can spot and explain driving anomalies using a frame-by-frame textual memory of the scene.",
+      "Individual research project comparing 6 memory and prompt setups on 9 videos (7 CARLA anomaly clips, 2 real-world) using Qwen3-VL on the university V100 GPU cluster (SLURM).",
     details: [
-      "Dataset: CARLA anomaly driving scenes.",
-      "Approach: Maintaining a structured frame-by-frame textual scene memory for temporal anomaly reasoning.",
-      "Compute: Running experiments on the university GPU cluster (SLURM, V100 GPUs).",
+      "Plain memory cut key-object recall from 74% to 65% because the model copied its earlier guesses.",
+      "A \"re-check memory\" rule recovered recall to 78% overall, and 94% on a real dashcam clip (preliminary).",
+      "Stack: Qwen3-VL, PyTorch, SLURM, V100 GPU cluster.",
     ],
   },
 ];

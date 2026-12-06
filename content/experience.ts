@@ -29,13 +29,13 @@ export const experiences: ExperienceItem[] = [
   {
     role: "AI Engineer (Founding Member)",
     organization: "The Product Works",
-    location: "Remote, India",
-    period: "Oct 2025 – Feb 2026",
+    location: "Remote",
+    period: "Oct 2025 – Mar 2026",
     type: "work",
     highlights: [
-      "Architected an AI-powered learning platform integrating LLM-driven content generation and personalized learning workflows, deployed for a live client academy.",
-      "Built a RAG pipeline using Ollama, Gemini API, and a vector database on PostgreSQL/Supabase to serve students and coaches.",
-      "Onboarded the first client academy within the first few months of launch, collaborated via Jira and Confluence, and led technical mentorship of the engineering team.",
+      "Worked on a live AI product used by nearly 500 users for their chess journey.",
+      "Presented 6 months of product-data analysis to non-technical founders and owned tasks from idea to release in Jira.",
+      "Built RAG pipelines and backend services on FastAPI, PostgreSQL/Supabase, Ollama, and Gemini API.",
     ],
     links: [
       { label: "Coach app", href: "https://coach.chessy.in/" },

@@ -302,7 +302,7 @@ function CohortLensVisual() {
           COHORTLENS · TEAM FLOWSTATE
         </span>
         <span className="rounded-full border border-[var(--teal)]/40 bg-[var(--teal)]/10 px-2 py-0.5 font-mono text-[9px] font-medium text-[var(--teal)]">
-          MEDTECH 2026 WINNER
+          MEDTECH 2026 · 2ND PLACE
         </span>
       </div>
 
