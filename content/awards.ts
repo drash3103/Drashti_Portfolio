@@ -39,6 +39,13 @@ export const awardsAndCertifications: AwardItem[] = [
     kind: "certification",
   },
   {
+    title: "MedTech & More Hackathon Magdeburg 2026 — Winner (Challenge #10)",
+    year: "Dec 2026",
+    detail:
+      "Won Challenge #10 (Automating Clinical Data Retrieval Across Hospital Systems) at Research Campus STIMULATE, Magdeburg with Team FlowState for CohortLens.",
+    kind: "award",
+  },
+  {
     title: "NPTEL Cloud Computing",
     year: "2024",
     detail: "NPTEL Course Certification.",

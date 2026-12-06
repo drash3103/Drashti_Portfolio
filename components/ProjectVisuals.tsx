@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 
 export function ProjectVisual({ slug }: { slug: string }) {
+  if (slug === "cohortlens-medtech-hackathon") return <CohortLensVisual />;
   if (slug === "carla-safety-case") return <CarlaVisual />;
   if (slug === "indian-languages-asr") return <SpeechVisual />;
   if (slug === "ai-captioning-glasses") return <GlassesVisual />;
@@ -37,9 +38,8 @@ function CarlaVisual() {
           >
             <p className="font-mono text-[9px] text-[var(--muted)]">{r.label}</p>
             <p
-              className={`mt-0.5 font-mono text-sm font-semibold ${
-                r.pass ? "text-[var(--teal)]" : "text-[var(--brick)]"
-              }`}
+              className={`mt-0.5 font-mono text-sm font-semibold ${r.pass ? "text-[var(--teal)]" : "text-[var(--brick)]"
+                }`}
             >
               {r.val}
             </p>
@@ -108,9 +108,8 @@ function SpeechVisual() {
               />
             </div>
             <span
-              className={`col-span-2 text-right font-mono text-[10px] font-semibold ${
-                b.best ? "text-[var(--teal)]" : "text-[var(--muted)]"
-              }`}
+              className={`col-span-2 text-right font-mono text-[10px] font-semibold ${b.best ? "text-[var(--teal)]" : "text-[var(--muted)]"
+                }`}
             >
               {b.wer}
             </span>
@@ -283,6 +282,46 @@ function HospitalTriageVisual() {
       <div className="flex items-center justify-between rounded-lg border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 font-mono text-[10px] text-[var(--muted)]">
         <span>SHAP + ESI Fusion</span>
         <span className="text-[var(--teal)]">FAISS + LLaMA 3.3</span>
+      </div>
+    </div>
+  );
+}
+
+function CohortLensVisual() {
+  const pipeline = [
+    "Question",
+    "RIS / PACS",
+    "HMAC-SHA256",
+    "MedGemma",
+    "Dataset ✓",
+  ];
+  return (
+    <div className="flex h-full w-full flex-col justify-between rounded-xl border border-[var(--line)] bg-[var(--bg)] p-4">
+      <div className="flex items-center justify-between gap-2">
+        <span className="font-mono text-[10px] uppercase tracking-widest text-[var(--muted)]">
+          COHORTLENS · TEAM FLOWSTATE
+        </span>
+        <span className="rounded-full border border-[var(--teal)]/40 bg-[var(--teal)]/10 px-2 py-0.5 font-mono text-[9px] font-medium text-[var(--teal)]">
+          MEDTECH 2026 WINNER
+        </span>
+      </div>
+
+      <div className="my-2 flex flex-wrap items-center gap-1.5">
+        {pipeline.map((step, i) => (
+          <div key={step} className="flex items-center gap-1.5">
+            <span className="rounded-md border border-[var(--line)] bg-[var(--surface)] px-2 py-1 font-mono text-[10px] text-[var(--ink)]">
+              {step}
+            </span>
+            {i < pipeline.length - 1 && (
+              <span className="font-mono text-[10px] text-[var(--marigold)]">→</span>
+            )}
+          </div>
+        ))}
+      </div>
+
+      <div className="flex items-center justify-between rounded-lg border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 font-mono text-[10px] text-[var(--muted)]">
+        <span>Local Ollama · Zero PHI leak</span>
+        <span className="text-[var(--marigold)]">DICOM + Cited RIS</span>
       </div>
     </div>
   );

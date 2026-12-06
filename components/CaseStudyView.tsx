@@ -75,6 +75,17 @@ export function CaseStudyView({
               {project.tags.map((tag) => (
                 <Tag key={tag} label={tag} />
               ))}
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-press inline-flex items-center gap-1 rounded-full bg-[var(--ink)] px-3.5 py-1.5 font-mono text-xs text-[var(--bg)] hover:bg-[var(--ink)]/90"
+                >
+                  Demo Video
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              )}
               {project.githubUrl && (
                 <a
                   href={project.githubUrl}
@@ -94,15 +105,15 @@ export function CaseStudyView({
         <section className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {project.readouts
             ? project.readouts.map((r) => (
-                <MetricReadout key={r.label} {...r} />
-              ))
+              <MetricReadout key={r.label} {...r} />
+            ))
             : project.metrics.map((m) => (
-                <MetricReadout
-                  key={m.label}
-                  label={m.label}
-                  valueDisplay={m.value}
-                />
-              ))}
+              <MetricReadout
+                key={m.label}
+                label={m.label}
+                valueDisplay={m.value}
+              />
+            ))}
         </section>
 
         {/* Visual figure */}

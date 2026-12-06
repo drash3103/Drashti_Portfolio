@@ -203,7 +203,7 @@ export default function HomePage() {
             <div className="flex items-center gap-2">
               <Trophy className="h-4 w-4 text-[var(--marigold)]" />
               <p className="font-mono text-2xl font-semibold text-[var(--ink)]">
-                <CountUp end={1} suffix="×" />
+                <CountUp end={2} suffix="×" />
               </p>
             </div>
             <p className="mt-0.5 font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--muted)]">

@@ -17,6 +17,7 @@ export interface FeaturedProject {
   readouts?: ProjectReadout[];
   tags: string[];
   githubUrl?: string;
+  demoUrl?: string;
   problem: string;
   whatIBuilt: string;
   howITested: string;
@@ -25,6 +26,59 @@ export interface FeaturedProject {
 }
 
 export const featuredProjects: FeaturedProject[] = [
+  {
+    slug: "cohortlens-medtech-hackathon",
+    title: "CohortLens: Clinical Data Retrieval Across RIS & PACS",
+    subtitle: "Privacy-preserving AI research assistant · MedTech & More Hackathon Winner",
+    period: "Dec 2026 · Hackathon Winner",
+    summary:
+      "Built with Team FlowState for Challenge #10 at MedTech & More Hackathon Magdeburg 2026 (Research Campus STIMULATE). Turns plain-language clinical research questions into traceable datasets from RIS and PACS using local MedGemma screening, HMAC-SHA256 pseudonymisation, DICOM viewing, and a what-if patient funnel.",
+    metrics: [
+      { label: "Event", value: "MedTech & More 2026 (Winner)" },
+      { label: "Local Screening", value: "MedGemma (Ollama)" },
+      { label: "Privacy", value: "HMAC-SHA256 + scrubbing" },
+      { label: "Systems", value: "RIS + PACS / DICOM" },
+    ],
+    readouts: [
+      {
+        label: "Hackathon Result",
+        valueDisplay: "Challenge #10 Winner",
+        fillPct: 100,
+        status: "pass",
+      },
+      {
+        label: "Local LLM Screening",
+        valueDisplay: "MedGemma (Ollama)",
+        fillPct: 100,
+        status: "pass",
+      },
+      {
+        label: "PHI Protection",
+        valueDisplay: "P-<HMAC-SHA256>",
+        fillPct: 100,
+        status: "pass",
+      },
+      {
+        label: "Data Provenance",
+        valueDisplay: "Cited RIS + DICOM",
+        fillPct: 100,
+        status: "pass",
+      },
+    ],
+    tags: ["Python", "MedGemma", "Ollama", "Playwright", "DICOM", "n8n", "GDPR"],
+    githubUrl: "https://github.com/medtech-hck-stimulate-2026",
+    demoUrl: "https://drive.google.com/file/d/1w7VLPdNLZ_k3WomDcCHFcddae_cXfC6k/view?usp=sharing",
+    problem:
+      "Clinical researchers spend hours manually searching Radiology Information Systems (RIS) and matching reports to PACS imaging studies. At the same time, strict GDPR rules prevent sending identifiable patient records to external cloud LLMs.",
+    whatIBuilt:
+      "With Team FlowState (Challenge #10, challenged by Dr. med. Maximilian Thormann and mentored by Mohammad Rezapourian), we built CohortLens. I designed the doctor-facing search screens in Lovable, connected them to the local backend, and worked on the initial direction and final pitch. The pipeline parses plain-language or dictated questions into validated eligibility criteria, pulls RIS reports (Playwright) and PACS/DICOM indexes locally, pseudonymises cohorts (HMAC-SHA256 IDs, 1–180 day date shifts, and rule-based scrubbing of names, MRNs, and titled doctors), screens scrubbed reports locally with MedGemma via Ollama, and presents cited passages, DICOM scans, a patient funnel, and a what-if threshold simulator.",
+    howITested:
+      "Verified the pipeline end-to-end on synthetic hospital data using pytest for the Python backend and npm test for the frontend—ensuring criteria validation halts on un-evaluable rules and pseudonymize.py aborts output if any known identifier or birth date remains after scrubbing.",
+    whatIFound:
+      "Keeping raw RIS/PACS files strictly local, separating question-only criteria parsing from patient data, and running MedGemma locally on pseudonymised text gives physicians full dataset traceability without exposing PHI.",
+    whatNext:
+      "Add a local NER pass to catch unusual free-text identifiers beyond rule-based scrubbing and run clinician usability sessions on a hospital sandbox.",
+  },
   {
     slug: "carla-safety-case",
     title: "ML Safety Case: Autonomous Driving Perception",
